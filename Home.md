@@ -28,17 +28,30 @@ Libraries needed
 
 ### create a new file and start writing your script
 ##Load the following R libraries in your script
+
 library(limma)
+
 library(edgeR)
+
 library(AnnotationDbi)
+
 library(org.Hs.eg.db)
+
 library(tidyverse)
+
 library(ggplot2)
+
 library(gridExtra)
+
 library(ggrepel)
+
 library(reshape2)
+
 library(GGally)
+
 library(EnhancedVolcano)
+
+
 ENSEMBL Id to Gene Symbol Code
 
 ####Code to replace ensembl ids in the count table, with gene symbol
