@@ -1,5 +1,16 @@
-# Example scripts for CLASS: B322 hands-on session
 
+# Bulk RNASeq Analysis Laboratory
+
+### Objective    
+    
+1. To get familiarised with R scripting
+2. Understanding the public data available through an article
+3. Find differentially expressed genes in PrimaryColon Vs Normal and Metastasis Vs PrimaryColon
+
+### Background Tasks
+* Please refer the github page complete analysis pipeline steps and the corresponding scripts uploaded in the link https://github.com/IBEXCluster/B322.
+
+**Scripts summary for your hands-on session**
 
 * **_01_download.sh:_** Script is to download Tutorial data from the GEO accession GSE50760
 
@@ -17,19 +28,7 @@
 
 * **_07_HTSeq.sh:_** Script is to Analyse the high-throughput sequencing data
 
-
-
-
-# Bulk RNASeq Analysis Laboratory
-
-Objective    
-    
-1. To get familiarised with R scripting
-2. Understanding the public data available through an article
-3. Find differentially expressed genes in PrimaryColon Vs Normal and Metastasis Vs PrimaryColon
-
-Background Tasks
-* Please refer the github page complete analysis pipeline steps and the corresponding scripts uploaded in the link https://github.com/IBEXCluster/B322.
+ **Differential expression hands-on session**
 * The above link has a folder “counts” where the files needed for differential expression task is available.
 * make sure you create a directory for this hands on ibex either on your home directory or under your scratch folder.
 * copy the meta data and counts files for GSE50760 in your working directory.
@@ -38,15 +37,20 @@ Background Tasks
 
 For this exercise, you need to login to ibex and load the following modules on command line
 
-###Loading modules
+> Loading modules
+
 module load R/3.6.0/gnu-6.4.0
+
 module load RStudio_Desktop/1.1.383
 
-###To invoke RStudio to work with R
-# type the below word, on the command line
-rstudio &
 
-Libraries needed 
+> To invoke RStudio to work with R
+
+> type the below word, on the command line
+
+_rstudio &_
+
+**Libraries needed **
 
 ### create a new file and start writing your script
 ##Load the following R libraries in your script
