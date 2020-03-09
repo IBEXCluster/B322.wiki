@@ -50,7 +50,6 @@ module load RStudio_Desktop/1.1.383
 
 _rstudio &_
 
-**Libraries needed **
 
 ### create a new file and start writing your script
 ##Load the following R libraries in your script
