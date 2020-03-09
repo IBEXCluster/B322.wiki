@@ -1,3 +1,25 @@
+# Example scripts for CLASS: B322 hands-on session
+
+
+Script is to download Tutorial data from the GEO accession GSE50760
+
+Script is to run quality control tool for high throughput sequence data using FastQC
+
+Script is to Trim the Fastq file using TRIMMOMATIC
+
+Script is to run quality control tool for high throughput sequence data using FastQC AFTER trimming the reads
+
+Script is to provide Aggregate results from multiple FastQC files generted from above step 04.
+
+(Optional) Script is to run mapper for RNA-Seq reads (Raw reads from 01 step) using Homo_sapiens GRCh38 reference
+
+Script is to run mapper for RNA-Seq reads (from the step 04, paired fastq.gz files using Homo_sapiens GRCh38 reference
+
+Script is to Analyse the high-throughput sequencing data
+
+
+
+
 # Bulk RNASeq Analysis Laboratory
 
 Objective    
@@ -110,4 +132,3 @@ https://kaust-ibex.slack.com/
 Students are requested to send the report to manjula.thimma@kaust.edu.sa, mentioning student(s) name and id
 Deadline for submission: March 28th 5.00pm 
  
-
