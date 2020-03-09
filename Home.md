@@ -67,38 +67,38 @@ gene <- data.frame(ENSGID=ensg, SYMBOL=sym, stringsAsFactors=F)
 
 Hands on Questions
 
-Question 1 :
+### Question 1 :
 Explore the data 
 1a. remove genes with no expression for all samples
 1b. boxplot of library size for Tissue group and Subjects
 1c. filter genes by expression before normalization
 1d. Look at the difference in cpm of raw expression and filtered expression values by density plots
 
-Question 2 :
+### Question 2 :
 Data normalisation by TMM method
 
-Question 3 :
+### Question 3 :
 Run multidimensionality reduction like PCA or MDS
 Find out the outlier or not properly grouped samples and remove them for downstream analysis
 
-Question 4 :
+### Question 4 :
 Differential expression for two contrasts a. PrimaryColon Vs Normal, b. MetastasisColon Vs PrimaryColon
 
-Question 5 :
+### Question 5 :
 Find differentially expressed genes at p value < 0.01 NS lfc=log2(4)
 
-Question 6 :
+### Question 6 :
 Find the functional analysis of top 10 differentially expressed genes in case a and case b
 (Use either DAVID or gprofiler for this)
 
-Question 7 :
+### Question 7 :
 Handson Results (for submission)
 
 Write a 3 page report on Population transcriptomic analysis explaining the workflow starting from input data to differential expression analysis.
 Explain in detail what does each part of the pipe line does,understand why you have to do that, tools used, output files, etc
 For differential expression analysis, make sure you could observe the DE genes, same as the authors of our reference paper.
 
-Submission Rule
+## Submission Rule
 
 We are looking for a report from a team of two students.
 If you can't make a group with your fellow student, we expect a report per student.
@@ -106,7 +106,7 @@ Reports not following these rules will not be considered for evaluation.
 Any queries related this lab should be addressed via B322 slack channel
 https://kaust-ibex.slack.com/
 
-Deadline for Submission
+## Deadline for Submission
 Students are requested to send the report to manjula.thimma@kaust.edu.sa, mentioning student(s) name and id
 Deadline for submission: March 28th 5.00pm 
  
