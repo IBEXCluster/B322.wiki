@@ -1,21 +1,21 @@
 # Example scripts for CLASS: B322 hands-on session
 
 
-Script is to download Tutorial data from the GEO accession GSE50760
+* **_01_download.sh:_** Script is to download Tutorial data from the GEO accession GSE50760
 
-Script is to run quality control tool for high throughput sequence data using FastQC
+* _**02_quality_control.sh:**_ Script is to run quality control tool for high throughput sequence data using FastQC
 
-Script is to Trim the Fastq file using TRIMMOMATIC
+* _**03_trimming.sh:**_ Script is to Trim the Fastq file using TRIMMOMATIC
 
-Script is to run quality control tool for high throughput sequence data using FastQC AFTER trimming the reads
+* _**04_quality_control_after_trimming.sh:**_ Script is to run quality control tool for high throughput sequence data using FastQC AFTER trimming the reads
 
-Script is to provide Aggregate results from multiple FastQC files generted from above step 04.
+* **_05_multiQC.sh:_** Script is to provide Aggregate results from multiple FastQC files generted from above step 04.
 
-(Optional) Script is to run mapper for RNA-Seq reads (Raw reads from 01 step) using Homo_sapiens GRCh38 reference
+* **_06a_mapping_raw_reads.sh:_**(Optional) Script is to run mapper for RNA-Seq reads (Raw reads from 01 step) using Homo_sapiens GRCh38 reference
 
-Script is to run mapper for RNA-Seq reads (from the step 04, paired fastq.gz files using Homo_sapiens GRCh38 reference
+* **_06b_mapping_trimmed_reads.sh:_** Script is to run mapper for RNA-Seq reads (from the step 04, paired fastq.gz files using Homo_sapiens GRCh38 reference
 
-Script is to Analyse the high-throughput sequencing data
+* **_07_HTSeq.sh:_** Script is to Analyse the high-throughput sequencing data
 
 
 
