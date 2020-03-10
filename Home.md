@@ -133,5 +133,6 @@ https://kaust-ibex.slack.com/
 
 ## Deadline for Submission
 Students are requested to send the report to manjula.thimma@kaust.edu.sa, mentioning student(s) name and id
-Deadline for submission: March 28th 5.00pm 
+
+**Deadline for submission:** March 28th 5.00pm 
  
