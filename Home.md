@@ -10,6 +10,25 @@
 ### Background Tasks
 * Please refer the github page complete analysis pipeline steps and the corresponding scripts uploaded in the link https://github.com/IBEXCluster/B322.
 
+* Here is the simple way to download all the scripts for your testing.
+
+1. Please login into Ibex and execute the below command (git clone). 
+
+_git clone --recursive https://github.com/IBEXCluster/B322.git_
+
+(This will download all the scripts & dataset for R available in the GitHub repository)
+ 
+2. Change the directory to B322
+
+_cd B322_
+ 
+
+3. To execute anyone of the script, use sh <script name>.
+
+For example: _sh ./01_download.sh_
+ 
+This above script will ask the SRRxxx number to download the dataset. This script will create a data/ directory and the job will be submitted to queue. The SRRxxx files (Read1 and Read2) will be downloaded into data/ directory.
+
 **Scripts summary for your hands-on session**
 
 * **_01_download.sh:_** Script is to download Tutorial data from the GEO accession GSE50760
